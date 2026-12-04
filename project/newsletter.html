@@ -6,6 +6,7 @@
     <title>WDD 131 - Final Project: Newsletter</title>
     <meta name="author" content="Madsen Wood">
     <meta name="description" content="This is the newsletter page of the final project assignment to allow user to sign up for a newsletter.">
+    <link rel="stylesheet" href="styles/batman-mobile.css">
     <link rel="stylesheet" href="styles/batman.css">
     <script src="scripts/batman.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,17 +18,22 @@
     <header>
         <h1>History of Batman</h1>
         <nav>
-            <a href="index.html">Home</a>
-            <a href="origin.html">Origin</a>
-            <a href="lore.html">Lore</a>
-            <a href="newsletter.html">Newsletter</a>
+            <button id="menu" aria-label="Nav Button">
+                <img src="images/batman-icon.svg" alt="bat-symbol" width="45">
+            </button>
+            <div class="navDiv">
+                <a href="index.html">Home</a>
+                <a href="origin.html">Origin</a>
+                <a href="lore.html">Lore</a>
+                <a href="newsletter.html">Newsletter</a>
+            </div>
         </nav>
     </header>
     <main>
         <h2>Join the Newsletter</h2>
         <p>You can join our newsletter! Whether you are an ardent fan or discovering DC's Batman, there's something for everyone.</p>
         <form action="get" action="newsletter_confirm.html">
-            
+
         </form>
     </main>
     <footer>

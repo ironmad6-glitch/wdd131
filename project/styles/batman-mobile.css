@@ -1,0 +1,128 @@
+:root {
+    --main_color: black;
+    --sec_color: rgb(70,70,70);
+    --heading_color: yellow;
+    --heading_font: 'Roboto', sans-serif;
+    --p_font_size: 1.25rem;
+}
+
+* {
+    margin: 0 auto;
+}
+
+header, footer {
+    background-color: var(--main_color);
+    padding: 20px 10px;
+}
+
+header{
+    display: grid;
+    grid-template-columns: auto auto;
+}
+
+h1 {
+    display: block;
+    
+    color: var(--heading_color);
+    font-family: var(--heading_font);
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.navDiv {
+    display: none;
+}
+
+.navDiv.show {
+    display: flex;
+    flex-direction: column;
+    align-content: end;
+    padding: 0;
+}
+
+#menu {
+    background-color: var(--main_color);
+    border: none;
+    align-self: flex-end;
+}
+
+#menu.show {
+    background-color: var(--sec_color);
+    border: solid var(--heading_color);
+    height: 55px;
+
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--heading_color);
+    font-size: 1.5rem;
+    font-family: var(--heading_font);
+    font-weight: 700;
+    margin-left: 10px;
+}
+
+nav a:hover {
+    text-decoration: underline var(--heading_color);
+}
+
+main {
+    background-color: var(--sec_color);
+    color: white;
+    padding: 15px calc(10rem + 10px) 15px calc(10rem + 12px);
+}
+
+div {
+    padding: 10px;
+}
+
+.originImg {
+    display: grid;
+    grid-template-columns: auto auto;
+}
+
+h2 {
+    color: var(--heading_color);
+    font-family: var(--heading_font);
+    margin-bottom: 5px;
+}
+
+picture {
+    display: block;
+    justify-self: center;
+    max-width: 700px;
+}
+
+h3 {
+    font-family: var(--heading_font);
+}
+
+p {
+    font-size: var(--p_font_size);
+}
+
+figure {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#lastModified {
+    margin-bottom: 10px;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+}
+
+footer a, footer p {
+    color: var(--heading_color);
+    font-size: var(--p_font_size);
+}

@@ -1,99 +1,30 @@
-:root {
-    --main_color: black;
-    --sec_color: rgb(70,70,70);
-    --heading_color: yellow;
-    --heading_font: 'Roboto', sans-serif;
-    --p_font_size: 1.25rem;
-}
+@media screen and (min-width: 600px) {
+    #menu {
+        display: none;
+    }
 
-* {
-    margin: 0 auto;
-}
+    nav {
+        margin-right: 10rem;
+        display: flex;
+        flex-direction: row;
+    }
 
-header, footer {
-    background-color: var(--main_color);
-    padding: 20px 10px;
-}
+    h1 {
+        margin-left: 10rem;
+    }
 
-header{
-    display: grid;
-    grid-template-columns: auto auto;
-}
+    .navDiv {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    }
 
-h1 {
-    display: block;
-    margin-left: 10rem;
-    color: var(--heading_color);
-    font-family: var(--heading_font);
-}
-
-nav {
-    margin-right: 10rem;
-    display: block;
-    justify-content: space-between;
-}
-
-nav a {
-    text-decoration: none;
-    color: var(--heading_color);
-    font-size: 1.5rem;
-    font-family: var(--heading_font);
-    font-weight: 700;
-    margin-left: 10px;
-}
-
-main {
-    background-color: var(--sec_color);
-    color: white;
-    padding: 15px calc(10rem + 10px) 15px calc(10rem + 12px);
-}
-
-div {
-    padding: 10px;
-}
-
-.originImg {
-    display: grid;
-    grid-template-columns: auto auto;
-}
-
-h2 {
-    color: var(--heading_color);
-    font-family: var(--heading_font);
-    margin-bottom: 5px;
-}
-
-picture {
-    display: block;
-    justify-self: center;
-    max-width: 700px;
-}
-
-h3 {
-    font-family: var(--heading_font);
-}
-
-p {
-    font-size: var(--p_font_size);
-}
-
-figure {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-}
-
-#lastModified {
-    margin-bottom: 10px;
-}
-
-footer {
-    display: flex;
-    flex-direction: column;
-}
-
-footer a, footer p {
-    color: var(--heading_color);
-    font-size: var(--p_font_size);
+    nav a {
+        text-decoration: none;
+        color: var(--heading_color);
+        font-size: 1.5rem;
+        font-family: var(--heading_font);
+        font-weight: 700;
+        margin-left: 10px;
+    }
 }
