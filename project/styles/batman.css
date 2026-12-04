@@ -22,13 +22,13 @@ header{
 
 h1 {
     display: block;
-    margin-left: 5px;
+    margin-left: 10rem;
     color: var(--heading_color);
     font-family: var(--heading_font);
 }
 
 nav {
-    margin-right: 5px;
+    margin-right: 10rem;
     display: block;
     justify-content: space-between;
 }
@@ -45,18 +45,28 @@ nav a {
 main {
     background-color: var(--sec_color);
     color: white;
-    padding: 15px;
+    padding: 15px calc(10rem + 10px) 15px calc(10rem + 12px);
 }
 
-/* div {
+div {
     padding: 10px;
-} */
+}
+
+.originImg {
+    display: grid;
+    grid-template-columns: auto auto;
+}
 
 h2 {
     color: var(--heading_color);
     font-family: var(--heading_font);
     margin-bottom: 5px;
-    /* margin-left: 5px; */
+}
+
+picture {
+    display: block;
+    justify-self: center;
+    max-width: 700px;
 }
 
 h3 {
@@ -76,6 +86,11 @@ figure {
 
 #lastModified {
     margin-bottom: 10px;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
 }
 
 footer a, footer p {
