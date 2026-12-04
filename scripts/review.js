@@ -14,6 +14,6 @@ numReviews++;
 if (numReviews == 1) {
   showNumber.textContent = `Thank you for posting the first review! 👍😄👍`;
 } else {
-  showNumber.textContent = `Number of newsletters signed up for: ${numReviews}`;
+  showNumber.textContent = `Number of posted reviews: ${numReviews}`;
 }
 localStorage.setItem("numReviews-ls", numReviews);
