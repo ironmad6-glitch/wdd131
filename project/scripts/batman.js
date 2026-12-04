@@ -60,7 +60,7 @@ const allies = [
         job: "Hero Policeman",
         imgPic: "images/profile-jim-gordon-edit-200h.jpg"
     }
-]
+];
 
 function showBatFam(allies) {
     const section = document.querySelector("#batFam");
