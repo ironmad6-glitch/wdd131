@@ -127,6 +127,11 @@ picture {
     margin-bottom: 10px;
 }
 
+picture img {
+    width: 100%;
+    height: auto;
+}
+
 figure {
     display: block;
     justify-self: center;
