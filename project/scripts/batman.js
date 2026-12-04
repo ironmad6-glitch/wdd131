@@ -78,13 +78,3 @@ function showBatFam(allies) {
 };
 showBatFam(allies);
 
-//LocalStorage Newsletters
-const showNumber = document.querySelector('#showNumber');
-let numReviews = Number(window.localStorage.getItem("numReviews-ls")) || 0;
-numReviews++;
-if (numReviews == 1) {
-  showNumber.textContent = `Thank you for being the first to sign up! 👍😄👍`;
-} else {
-  showNumber.textContent = `Number of newsletters signed up for: ${numReviews}`;
-}
-localStorage.setItem("numReviews-ls", numReviews);
