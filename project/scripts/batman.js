@@ -77,7 +77,8 @@ const allies = [
 
 function showBatFam(allies) {
     const section = document.querySelector("#batFam");
-    let sections = "";
+    if (section) {
+        let sections = "";
     for (const ally of allies) {
         sections += `<section class="allies">
                 <img src="${ally.imgPic}" alt="Ally" loading="lazy">
@@ -88,5 +89,6 @@ function showBatFam(allies) {
             </section>`
     }
     section.innerHTML = sections;
+    }
 };
 showBatFam(allies);
